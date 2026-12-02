@@ -1,0 +1,37 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ブログ: 新規記事を作成",
+      "type": "shell",
+      "command": "npm run new-post -- ${input:slug}",
+      "problemMatcher": []
+    },
+    {
+      "label": "ブログ: プレビュー (dev server)",
+      "type": "shell",
+      "command": "npm run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "ブログ: 記事をチェック",
+      "type": "shell",
+      "command": "npm run check-posts",
+      "problemMatcher": []
+    },
+    {
+      "label": "ブログ: 公開 (チェック→ビルド→push)",
+      "type": "shell",
+      "command": "npm run publish-post",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "slug",
+      "type": "promptString",
+      "description": "記事のslug（URLになる。半角小文字・数字・- _）"
+    }
+  ]
+}
