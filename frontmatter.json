@@ -1,0 +1,47 @@
+{
+  "$schema": "https://frontmatter.codes/frontmatter.schema.json",
+  "frontMatter.content.publicFolder": "public",
+  "frontMatter.preview.host": "http://localhost:3000",
+  "frontMatter.taxonomy.dateFormat": "yyyy-MM-dd",
+  "frontMatter.content.pageFolders": [
+    {
+      "title": "posts",
+      "path": "[[workspace]]/_posts",
+      "filePrefix": "",
+      "previewPath": "/posts",
+      "trailingSlash": false,
+      "contentTypes": ["default"],
+      "disableCreation": true
+    }
+  ],
+  "frontMatter.taxonomy.contentTypes": [
+    {
+      "name": "default",
+      "pageBundle": false,
+      "previewPath": "/posts",
+      "fields": [
+        { "title": "タイトル", "name": "title", "type": "string", "required": true },
+        { "title": "概要（一覧・OGPに表示）", "name": "excerpt", "type": "string", "multiline": true, "required": true },
+        { "title": "カバー画像", "name": "coverImage", "type": "image", "isPreviewImage": true, "required": true },
+        { "title": "日付", "name": "date", "type": "datetime", "dateFormat": "yyyy-MM-dd", "isPublishDate": true, "required": true },
+        {
+          "title": "著者",
+          "name": "author",
+          "type": "fields",
+          "fields": [
+            { "title": "名前", "name": "name", "type": "string", "default": "tatsubon" },
+            { "title": "アイコン", "name": "picture", "type": "image", "default": "/assets/blog/authors/20250618_165925.png" }
+          ]
+        },
+        {
+          "title": "OGP画像（SNSシェア用）",
+          "name": "ogImage",
+          "type": "fields",
+          "fields": [
+            { "title": "URL", "name": "url", "type": "image" }
+          ]
+        }
+      ]
+    }
+  ]
+}

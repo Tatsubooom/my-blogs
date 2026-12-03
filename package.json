@@ -3,7 +3,10 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "new-post": "node scripts/new-post.mjs",
+    "check-posts": "node scripts/check-posts.mjs",
+    "publish-post": "node scripts/publish-post.mjs"
   },
   "dependencies": {
     "classnames": "^2.5.1",
