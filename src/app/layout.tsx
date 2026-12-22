@@ -3,7 +3,7 @@ import Header from "./_components/header";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import cn from "classnames";
-import { ThemeSwitcher } from "./_components/theme-switcher";
+import { ThemeScript } from "./_components/theme-switcher";
 
 import "zenn-content-css";
 import "./globals.css";
@@ -38,6 +38,8 @@ export default function RootLayout({
   return (
     <html lang="ja" suppressHydrationWarning>
       <head>
+        <ThemeScript />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link
           rel="apple-touch-icon"
           sizes="180x180"
@@ -71,11 +73,10 @@ export default function RootLayout({
         <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
       </head>
       <body
-        className={cn(inter.className,"bg-[#f0f7ff] text-slate-900")}
+        className={cn(inter.className, "bg-[#f0f7ff] text-slate-900 dark:bg-[#0d1117] dark:text-slate-200")}
       >
-        <ThemeSwitcher />
         <Header />
-        <div className="min-h-screen pt-20">{children}</div>
+        <div className="min-h-screen pt-16 sm:pt-20">{children}</div>
       </body>
     </html>
   );

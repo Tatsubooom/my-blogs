@@ -27,8 +27,8 @@ export function PostPreview({
       </div>
 
       <div className="flex-1 text-center">
-        <h3 className="text-xl font-bold leading-snug mb-2 ">
-          <Link href={`/posts/${slug}`} className="hover:underline text-[#0e1117]">
+        <h3 className="text-lg font-bold leading-snug mb-2 sm:text-xl">
+          <Link href={`/posts/${slug}`} className="hover:underline text-[#0e1117] dark:text-slate-100">
             {title}
           </Link>
         </h3>
