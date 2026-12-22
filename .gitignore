@@ -41,3 +41,6 @@ next-env.d.ts
 
 # Front Matter CMS local cache
 /.frontmatter/database/
+
+# 原稿置き場（Word など）
+/Temp/
