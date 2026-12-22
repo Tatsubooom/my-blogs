@@ -8,8 +8,8 @@ type Props = {
 
 export function MoreStories({ posts }: Props) {
   return (
-    <section className="max-w-3xl mx-auto px-5">
-      <h2 className="mb-8 text-5xl font-bold">Posts</h2>
+    <section className="max-w-3xl mx-auto">
+      <h2 className="mb-6 text-4xl font-bold md:mb-8 md:text-5xl">Posts</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-12">
         {posts.map((post, index) => {
           const isLastRow = index >= posts.length - (posts.length % 2 === 0 ? 2 : 1);
@@ -17,7 +17,7 @@ export function MoreStories({ posts }: Props) {
           return (
             <div 
               key={post.slug} 
-              className={cn(!isLastRow && "border-b border-slate-800")}
+              className={cn(!isLastRow && "border-b border-slate-800 dark:border-slate-700")}
             >
               <PostPreview
                 title={post.title}

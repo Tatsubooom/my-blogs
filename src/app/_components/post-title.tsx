@@ -6,7 +6,7 @@ type Props = {
 
 export function PostTitle({ children }: Props) {
   return (
-    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-tight md:leading-none mb-12 text-center md:text-left text-[#0e1117]">
+    <h1 className="mt-6 mb-4 text-3xl font-bold leading-tight tracking-tight text-[#0e1117] dark:text-slate-100 sm:text-4xl md:mt-10 lg:text-5xl lg:leading-tight">
       {children}
     </h1>
   );
